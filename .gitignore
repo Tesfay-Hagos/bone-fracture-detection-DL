@@ -1,0 +1,20 @@
+# Model weights (too large for GitHub — host on HuggingFace / Google Drive)
+models/
+streamlit_onnx_models_v0/
+streamlit_onnx_models_v0.zip
+streamlit_sample_images_v0.zip
+*.pt
+*.onnx
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db

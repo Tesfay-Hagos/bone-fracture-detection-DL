@@ -1,0 +1,12 @@
+names:
+- boneanomaly
+- fracture
+- metal
+- periostealreaction
+- pronatorsign
+- softtissue
+nc: 6
+path: /kaggle/working/graz_filtered
+test: images/test
+train: images/train
+val: images/valid
